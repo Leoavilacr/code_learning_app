@@ -1,0 +1,11 @@
+node_modules
+dist
+*.log
+npm-debug.log*
+.DS_Store
+
+# Backend
+backend/src/db/code_learning.db
+
+# Vite
+.vite
