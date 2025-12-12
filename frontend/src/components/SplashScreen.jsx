@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import retaloLogo from "../assets/retalo-logo.png";
 
 // AJUSTADO: usa el mismo puerto que tu backend (probablemente 3000)
 const API_BASE = "http://localhost:3000";
@@ -98,17 +99,20 @@ const SplashScreen = ({ user, setUser }) => {
       <div className="splash-card">
         <div className="splash-info">
           <h1 className="splash-title">
-            Aprende programación jugando laberintos.
+            Aprende programación jugando.
           </h1>
           <p className="splash-text">
             Crea tu usuario para guardar tu progreso, niveles e intentos en los
             juegos.
           </p>
           <ul className="splash-list">
-            <li>• Progreso por usuario</li>
-            <li>• Nivel de dificultad creciente</li>
-            <li>• Estadísticas e intentos</li>
+            <li>Progreso por usuario</li>
+            <li>Nivel de dificultad creciente</li>
+            <li>Estadísticas e intentos</li>
           </ul>
+          <div className="splash-logo">
+            <img src={retaloLogo} alt="Logo Retalo" />
+          </div>
         </div>
 
         <div className="auth-panel">

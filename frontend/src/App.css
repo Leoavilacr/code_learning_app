@@ -709,6 +709,23 @@ input[type="number"] {
   line-height: 1.6;
 }
 
+.splash-logo {
+  margin: 10px auto 14px;
+  overflow: hidden;
+  width: 240px;
+  display: flex;
+  justify-content: center;
+}
+
+.splash-logo img {
+  width: calc(100% + 4px);
+  margin-left: -2px; /* recorta 2px por lado y corre a la izquierda */
+  margin-top: -2px;  /* recorta 2px arriba */
+  margin-bottom: -2px; /* recorta 2px abajo */
+  display: block;
+  filter: drop-shadow(0 10px 25px rgba(0,0,0,0.35));
+}
+
 .auth-panel {
   background: rgba(0, 0, 0, 0.22);
   border: 1px solid rgba(255, 255, 255, 0.08);
